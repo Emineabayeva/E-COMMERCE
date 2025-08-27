@@ -1,0 +1,343 @@
+
+/* ?hero  */
+
+.mySwiper .swiper-button-next,
+.mySwiper .swiper-button-prev {
+  color: white !important;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+ 
+ 
+/*? LikedProducts */
+
+.swiper-pagination-bullet-active {
+  background-color: #000 !important; /* Aktiv nöqtə də qara */
+}
+
+
+
+/* Mobil ekranlar - 320px və daha kiçik */
+@media (max-width: 320px) {
+  .LikedProducts-left button {
+    margin-left: 50px !important;
+  }
+  .LikedProducts-slider img {
+    height: 490px !important;
+  }
+}
+
+/* Mobil ekranlar - 576px-ə qədər */
+@media (max-width: 576px) {
+  .LikedProducts {
+    padding: 40px 0 0 0;
+  }
+  .LikedProducts-left h1 {
+    font-size: 35px;
+    margin-top: 10px;
+    text-align: center;
+  }
+  .LikedProducts-left p {
+    margin-top: 20px;
+    text-align: center;
+  }
+  .LikedProducts-left button {
+    margin-top: 30px;
+    margin-left: 84px;
+  }
+  .LikedProducts-slider {
+    padding: 40px 0;
+  }
+}
+
+/* Kiçik tablet və böyük ekranlar - 720px ilə 1024px */
+@media (min-width: 720px) and (max-width: 1024px) {
+  .LikedProducts-slider {
+    padding: 60px 0;
+  }
+  .LikedProducts {
+    padding: 40px 0 0 0;
+  }
+  .LikedProducts-left h1 {
+    font-size: 40px !important;
+    margin-top: 10px;
+  }
+  .LikedProducts-left p {
+    margin-top: 20px !important;
+    font-size: 30px;
+  }
+  .LikedProducts-left button {
+    margin-top: 30px;
+    padding: 15px 35px;
+    font-size: 16px;
+  }
+  .LikedProducts-slider img {
+    height: 490px !important;
+  }
+}
+
+
+/* ?PeopleSay */
+
+
+.PeopleSay .swiper-button-next,
+.PeopleSay .swiper-button-prev {
+  color: #000 !important;   
+  fill: #000 !important;    
+}
+
+
+.PeopleSay .swiper-button-next:hover,
+.PeopleSay .swiper-button-prev:hover {
+  color: #333 !important;
+}
+
+
+.people-say-slider .swiper-button-next::after,
+.people-say-slider .swiper-button-prev::after {
+  color: #000 !important;
+  font-size: 40px;
+}
+/* ?PeopleSay */
+
+/*? categories  */
+
+@media (min-width: 720px) and (max-width: 1024px) {
+  .categories-start p {
+    font-size: 18px;
+  }
+
+  .categories-center p {
+    font-size: 18px;
+  }
+
+  .categories-end p {
+    font-size: 18px;
+  }
+}
+
+/*? Footer  */
+
+
+@media (max-width: 576px) {
+  footer {
+    padding: 7px 0;
+  }
+
+  .foot {
+    flex-direction: column;
+    text-align: left;
+  }
+
+  .footer-middle {
+    flex-direction: column;
+  }
+
+  .footer-right {
+    flex-direction: column;
+  }
+
+  .footer-column h3 {
+    text-align: left !important;
+  }
+
+  .footer-column ul li a {
+    text-align: left;
+    display: block;
+    font-size: 16px;
+  }
+
+  .footer-column ul {
+    padding-left: 0;
+  }
+
+  .footer-list {
+    text-align: left;
+  }
+
+  .footer-list h3 {
+    text-align: left;
+  }
+
+  .footer-list ul li a {
+    text-align: left;
+    display: block;
+    padding-left: 0;
+    margin-left: 0;
+  }
+
+
+  .footer-middle {
+    padding-bottom: 0;
+    gap: 30px;
+  }
+
+  .footer-right .footer-column {
+    margin-bottom: 30px;
+    /* Boşluğu artırırıq */
+  }
+
+  .footer-right {
+    padding: 1px 0;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+ 
+}
+
+
+
+@media (min-width: 720px) and (max-width: 1024px) {
+  footer {
+    padding: 10px 0 !important;
+  }
+
+  .foot {
+    flex-direction: column;
+    text-align: left;
+  }
+
+  .foot-icon {
+    margin-right: 170px;
+  }
+
+  .footer-content p {
+    font-size: 19px;
+  }
+
+  .footer-bottom {
+    padding: 10px 0;
+  }
+
+  .footer-column h3 {
+    font-size: 24px;
+  }
+
+  .footer-column ul li a {
+    font-size: 18px;
+  }
+
+  .bottom-tex p {
+    font-size: 18px;
+  }
+
+  .footer-links a {
+    font-size: 18px;
+  }
+
+  .footer-left img {
+    height: 53px;
+  }
+}
+
+
+
+
+
+footer {
+  background-color: #181717;
+  color: #ccc;
+  padding: 20px 0;
+}
+
+.footer-left img {
+  background-color: #fff;
+  margin: 30px 0;
+}
+
+.footer-left p {
+  font-size: 18px;
+  opacity: .7;
+
+}
+
+.footer-left {
+  padding-top: 30px;
+}
+
+.footer-left form input {
+  margin: 15px 0;
+  background-color: #302f2f;
+  padding: 10px 30px;
+  border: 1px solid #302f2f;
+  color: #fff;
+  width: 99%;
+}
+
+.foot {
+  display: flex;
+  justify-content: space-around;
+}
+
+.footer-right {
+  display: flex;
+  justify-content: space-between;
+}
+
+
+
+.payment-icons {
+  display: flex;
+  flex-direction:row;
+  gap: 20px;
+
+}
+
+.footer-column ul li a {
+  color: #fff;
+  opacity: .7;
+  text-decoration: none;
+  margin-right: 30px;
+  font-size: 14px;
+}
+
+.footer-column h3 {
+  color: #fff;
+  text-align: center;
+  font-size: 19px;
+}
+
+
+.footer-middle {
+  margin: 50px 0;
+  display: flex;
+  gap: 80px;
+}
+
+.footer-list ul li a {
+  margin-left: 25px;
+}
+
+.footer-right {
+  padding: 40px 0;
+  margin-right: 120px;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-bottom p {
+  color: #fff;
+  opacity: .7;
+  font-size: 14px;
+}
+
+.footer-links a {
+  color: #fff;
+  opacity: .7;
+  font-size: 14px;
+  text-decoration: none;
+  margin-right: 18px;
+}
+
+
+
+
+/*? Footer  */
